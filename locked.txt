@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+465795d7b103482a6b525eddb6594fd673caa2e54df846480765a36ed0a00232  Theorems/ZeilbergerBressoud/A.lean
+c0c1b32f8d594cea20444c5201ec88e368a607be508f3d4ca758ada11811f1d6  Theorems/ZeilbergerBressoud/B.lean
+13bad0f96c3ab42970a468b114bc5be5cfa2d3ae87f33278df843b6ee0f2e5c3  Theorems/ZeilbergerBressoud/Equiv.lean
