@@ -1,0 +1,14 @@
+{
+  "slug": "ZeilbergerBressoud",
+  "issue": "TuriMath/zeilberger-bressoud-theorem#1",
+  "tier": 3,
+  "source": "Zeilberger–Bressoud 1985 (Discrete Math. 54); proof follows Károlyi–Nagy, Proc. AMS 142 (2014), arXiv:1211.6484",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["MvPolynomial.combinatorial_nullstellensatz_exists_eval_ne_zero", "Polynomial.natDegree_prod_of_monic", "Finset.prod_univ_sum", "Finset.prod_range_add", "AddMonoidAlgebra.prod_single", "MvPolynomial.aeval_monomial", "RatFunc.algebraMap_injective"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Károlyi–Nagy Lagrange-interpolation proof. Mathlib has Alon's Combinatorial Nullstellensatz but not the coefficient formula, so Lagrange.lean derives it (interpolant minus f vanishes on the grid, then CN). Grid.lean: only one grid point avoids the zeros of the q-Dyson polynomial (pigeonhole cover of [0,A) by intervals plus a maximal-inversion argument). Eval.lean: the Lagrange term at that point is a division-free induction on n (telescoping q-Pochhammer ratios). Laurent.lean transports the Laurent constant term to a polynomial coefficient. main is derived from the cleared-denominator form via Equiv."
+}
